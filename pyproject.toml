@@ -1,0 +1,34 @@
+[project]
+name = "activity-tracker"
+version = "0.1.0"
+description = "Pomiar czasu aktywności przy komputerze (Windows)."
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = ["black", "mypy", "pylint", "taskipy"]
+
+[tool.taskipy.tasks]
+lint = "pylint app"
+typecheck = "mypy ."
+
+[tool.black]
+line-length = 88
+target-version = ["py314"]
+
+[tool.mypy]
+exclude = ['^\.venv/']
+python_version = "3.14"
+strict = true
+
+[tool.pylint.main]
+disable = [
+    "missing-class-docstring",
+    "missing-function-docstring",
+    "missing-module-docstring",
+]
+ignore = [".venv"]
+py-version = "3.14"
+
+[tool.pylint.format]
+max-line-length = 88

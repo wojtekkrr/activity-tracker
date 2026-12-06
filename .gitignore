@@ -1,3 +1,9 @@
 .claude
 
+.mypy_cache
+
+.venv
+
+.vscode
+
 notes
