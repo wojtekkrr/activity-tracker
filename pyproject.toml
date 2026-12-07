@@ -9,7 +9,7 @@ dependencies = []
 dev = ["black", "mypy", "pylint", "taskipy"]
 
 [tool.taskipy.tasks]
-lint = "pylint app"
+lint = "pylint activity_tracker"
 typecheck = "mypy ."
 
 [tool.black]
