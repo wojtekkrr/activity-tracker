@@ -7,7 +7,7 @@ class _LastInputInfo(ctypes.Structure):  # pylint: disable=too-few-public-method
     _fields_ = [("cbSize", wintypes.UINT), ("dwTime", wintypes.DWORD)]
 
 
-def idle_seconds() -> float:
+def last_input() -> float:
     # WinAPI wymaga rozmiaru przed wywołaniem
     info = _LastInputInfo(cbSize=ctypes.sizeof(_LastInputInfo))
     if not ctypes.windll.user32.GetLastInputInfo(ctypes.byref(info)):
